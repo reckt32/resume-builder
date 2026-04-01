@@ -52,25 +52,23 @@ export default function BuilderLayout() {
 
   if (!store.hydrated) {
     return (
-      <div className="flex h-screen items-center justify-center bg-slate-950">
-        <div className="h-8 w-8 animate-spin rounded-full border-2 border-slate-600 border-t-indigo-500" />
+      <div className="flex h-screen items-center justify-center bg-zinc-950">
+        <div className="h-8 w-8 animate-spin rounded-full border-2 border-zinc-800 border-t-zinc-200" />
       </div>
     );
   }
 
   return (
-    <div className="relative flex h-screen flex-col overflow-hidden bg-[#0B0F19] print:block print:h-auto print:bg-white">
-      {/* Dynamic Background Lighting */}
-      <div className="pointer-events-none absolute -left-[10%] -top-[10%] h-[50%] w-[50%] rounded-full bg-indigo-600/15 blur-[120px] print:hidden" />
-      <div className="pointer-events-none absolute -bottom-[10%] -right-[10%] h-[50%] w-[50%] rounded-full bg-fuchsia-600/15 blur-[120px] print:hidden" />
+    <div className="relative flex h-screen flex-col overflow-hidden bg-zinc-950 print:block print:h-auto print:bg-white">
+      {/* Background Orbs Removed for Minimal Look */}
 
       <div className="hidden h-full md:flex print:block print:h-auto">
-        <div className="relative z-10 flex w-[480px] shrink-0 flex-col border-r border-slate-800/60 bg-[#0B0F19]/60 shadow-2xl backdrop-blur-3xl print:hidden">
-          <div className="flex items-center gap-3 border-b border-slate-800 px-6 py-4">
-            <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-gradient-to-br from-indigo-500 to-purple-600">
-              <span className="text-sm font-bold text-white">R</span>
+        <div className="relative z-10 flex w-[480px] shrink-0 flex-col border-r border-zinc-800/60 bg-zinc-950/60 shadow-2xl backdrop-blur-3xl print:hidden">
+          <div className="flex items-center gap-3 border-b border-zinc-800 px-6 py-4">
+            <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-zinc-100">
+              <span className="text-sm font-bold text-zinc-950">R</span>
             </div>
-            <h1 className="text-base font-semibold text-slate-100">
+            <h1 className="text-base font-semibold text-zinc-100">
               Resume Builder
             </h1>
           </div>
@@ -80,12 +78,12 @@ export default function BuilderLayout() {
             <div className="h-24" />
           </div>
 
-          <div className="absolute bottom-0 left-0 right-0 border-t border-slate-800/60 bg-[#0B0F19]/80 px-5 py-4 backdrop-blur-xl">
+          <div className="absolute bottom-0 left-0 right-0 border-t border-zinc-800/60 bg-zinc-950/80 px-5 py-4 backdrop-blur-xl">
             <div className="flex gap-2">
               <button
                 type="button"
                 onClick={handlePrint}
-                className="group flex flex-1 items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-indigo-500 via-purple-500 to-indigo-500 bg-[length:200%_auto] px-4 py-3 text-[15px] font-semibold tracking-wide text-white shadow-[0_0_20px_rgba(99,102,241,0.3)] transition-all duration-300 hover:bg-right hover:shadow-[0_0_25px_rgba(99,102,241,0.5)] active:scale-95"
+                className="group flex flex-1 items-center justify-center gap-2 rounded-xl bg-zinc-100 px-4 py-3 text-[15px] font-semibold tracking-wide text-zinc-900 shadow-[0_0_15px_rgba(255,255,255,0.05)] transition-all duration-300 hover:bg-white hover:shadow-[0_0_20px_rgba(255,255,255,0.1)] active:scale-95"
               >
                 <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
                   <path d="M4 6V1H12V6M4 12H2C1.44772 12 1 11.5523 1 11V7C1 6.44772 1.44772 6 2 6H14C14.5523 6 15 6.44772 15 7V11C15 11.5523 14.5523 12 14 12H12M4 9H12V15H4V9Z" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
@@ -95,14 +93,14 @@ export default function BuilderLayout() {
               <button
                 type="button"
                 onClick={store.exportJSON}
-                className="rounded-xl border border-slate-700/60 bg-slate-800/40 px-4 py-3 text-[15px] font-semibold text-slate-300 transition-all duration-300 hover:border-slate-500/60 hover:bg-slate-700/50 hover:text-white active:scale-95"
+                className="rounded-xl border border-zinc-800 bg-zinc-900/40 px-4 py-3 text-[15px] font-semibold text-zinc-300 transition-all duration-300 hover:border-zinc-700 hover:bg-zinc-800/50 hover:text-white active:scale-95"
               >
                 JSON
               </button>
               <button
                 type="button"
                 onClick={() => setShowResetConfirm(true)}
-                className="rounded-xl border border-slate-700/60 bg-slate-800/40 px-4 py-3 text-[15px] font-semibold text-slate-300 transition-all duration-300 hover:border-red-500/40 hover:bg-red-500/15 hover:text-red-300 active:scale-95"
+                className="rounded-xl border border-zinc-800 bg-zinc-900/40 px-4 py-3 text-[15px] font-semibold text-zinc-300 transition-all duration-300 hover:border-red-500/40 hover:bg-red-500/10 hover:text-red-400 active:scale-95"
               >
                 Reset
               </button>
@@ -112,7 +110,7 @@ export default function BuilderLayout() {
 
         <div
           ref={previewContainerRef}
-          className="flex flex-1 items-start justify-center overflow-auto bg-slate-800/30 py-6 print:block print:overflow-visible print:bg-white print:p-0"
+          className="flex flex-1 items-start justify-center overflow-auto bg-zinc-900/30 py-6 print:block print:overflow-visible print:bg-white print:p-0"
         >
           <div ref={previewInnerRef} className="print:!transform-none">
             <ResumePreview data={store.data} />
@@ -121,11 +119,11 @@ export default function BuilderLayout() {
       </div>
 
       <div className="flex h-full flex-col md:hidden print:hidden">
-        <div className="flex items-center gap-3 border-b border-slate-800 px-4 py-3">
-          <div className="flex h-7 w-7 items-center justify-center rounded-lg bg-gradient-to-br from-indigo-500 to-purple-600">
-            <span className="text-xs font-bold text-white">R</span>
+        <div className="flex items-center gap-3 border-b border-zinc-800 px-4 py-3">
+          <div className="flex h-7 w-7 items-center justify-center rounded-lg bg-zinc-100">
+            <span className="text-xs font-bold text-zinc-950">R</span>
           </div>
-          <h1 className="text-sm font-semibold text-slate-100">
+          <h1 className="text-sm font-semibold text-zinc-100">
             Resume Builder
           </h1>
         </div>
@@ -151,7 +149,7 @@ export default function BuilderLayout() {
                 animate={{ x: 0, opacity: 1 }}
                 exit={{ x: 20, opacity: 0 }}
                 transition={{ duration: 0.2, ease: "easeInOut" }}
-                className="absolute inset-0 overflow-auto bg-slate-800/30 p-4"
+                className="absolute inset-0 overflow-auto bg-zinc-900/30 p-4"
               >
                 <div
                   ref={previewContainerRef}
@@ -166,38 +164,38 @@ export default function BuilderLayout() {
           </AnimatePresence>
         </div>
 
-        <div className="border-t border-slate-800 bg-slate-900/95 backdrop-blur-md">
+        <div className="border-t border-zinc-800 bg-zinc-950/95 backdrop-blur-md">
           <div className="flex gap-2 px-4 py-2">
             <button
               type="button"
               onClick={handlePrint}
-              className="flex flex-1 items-center justify-center gap-1.5 rounded-lg bg-indigo-600 px-3 py-2 text-xs font-medium text-white"
+              className="flex flex-1 items-center justify-center gap-1.5 rounded-lg bg-zinc-100 px-3 py-2 text-xs font-medium text-zinc-900"
             >
               PDF
             </button>
             <button
               type="button"
               onClick={store.exportJSON}
-              className="rounded-lg border border-slate-700 px-3 py-2 text-xs font-medium text-slate-300"
+              className="rounded-lg border border-zinc-800 px-3 py-2 text-xs font-medium text-zinc-300"
             >
               JSON
             </button>
             <button
               type="button"
               onClick={() => setShowResetConfirm(true)}
-              className="rounded-lg border border-slate-700 px-3 py-2 text-xs font-medium text-slate-300"
+              className="rounded-lg border border-zinc-800 px-3 py-2 text-xs font-medium text-zinc-300"
             >
               Reset
             </button>
           </div>
-          <div className="flex border-t border-slate-800">
+          <div className="flex border-t border-zinc-800">
             <button
               type="button"
               onClick={() => setActiveTab("edit")}
               className={`flex flex-1 items-center justify-center gap-2 py-3 text-sm font-medium transition-colors ${
                 activeTab === "edit"
-                  ? "text-indigo-400"
-                  : "text-slate-500"
+                  ? "text-zinc-100"
+                  : "text-zinc-500"
               }`}
             >
               <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -210,8 +208,8 @@ export default function BuilderLayout() {
               onClick={() => setActiveTab("preview")}
               className={`flex flex-1 items-center justify-center gap-2 py-3 text-sm font-medium transition-colors ${
                 activeTab === "preview"
-                  ? "text-indigo-400"
-                  : "text-slate-500"
+                  ? "text-zinc-100"
+                  : "text-zinc-500"
               }`}
             >
               <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -236,26 +234,26 @@ export default function BuilderLayout() {
               initial={{ scale: 0.95, opacity: 0 }}
               animate={{ scale: 1, opacity: 1 }}
               exit={{ scale: 0.95, opacity: 0 }}
-              className="mx-4 w-full max-w-sm rounded-2xl border border-slate-700 bg-slate-800 p-6 shadow-2xl"
+              className="mx-4 w-full max-w-sm rounded-2xl border border-zinc-800 bg-zinc-900 p-6 shadow-2xl"
             >
-              <h3 className="mb-2 text-lg font-semibold text-slate-100">
+              <h3 className="mb-2 text-lg font-semibold text-zinc-100">
                 Reset Resume?
               </h3>
-              <p className="mb-6 text-sm text-slate-400">
+              <p className="mb-6 text-sm text-zinc-400">
                 This will clear all your data and cannot be undone.
               </p>
               <div className="flex gap-3">
                 <button
                   type="button"
                   onClick={() => setShowResetConfirm(false)}
-                  className="flex-1 rounded-lg border border-slate-600 px-4 py-2.5 text-sm font-medium text-slate-300 transition-colors hover:bg-slate-700"
+                  className="flex-1 rounded-lg border border-zinc-700 px-4 py-2.5 text-sm font-medium text-zinc-300 transition-colors hover:bg-zinc-800 hover:text-white"
                 >
                   Cancel
                 </button>
                 <button
                   type="button"
                   onClick={handleReset}
-                  className="flex-1 rounded-lg bg-red-600 px-4 py-2.5 text-sm font-medium text-white transition-colors hover:bg-red-500"
+                  className="flex-1 rounded-lg bg-red-500/10 px-4 py-2.5 text-sm font-medium text-red-400 border border-red-500/20 transition-colors hover:bg-red-500/20 hover:text-red-300"
                 >
                   Reset Everything
                 </button>
