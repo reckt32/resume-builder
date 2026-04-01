@@ -32,7 +32,7 @@ function ResumePreviewInner({ data }: ResumePreviewProps) {
       {isEmpty ? (
         <div className="flex h-full min-h-[260mm] flex-col items-center justify-center text-center">
           <div className="mb-4 text-5xl opacity-20">📄</div>
-          <p className="text-sm text-slate-400">
+          <p className="text-sm text-zinc-400">
             Start typing to see your resume come to life
           </p>
         </div>

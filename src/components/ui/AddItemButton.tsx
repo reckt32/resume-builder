@@ -10,7 +10,7 @@ export default function AddItemButton({ label, onClick }: AddItemButtonProps) {
     <button
       type="button"
       onClick={onClick}
-      className="group flex w-full items-center justify-center gap-2.5 rounded-2xl border-2 border-dashed border-slate-700/80 bg-slate-800/20 px-4 py-4 text-[15px] font-semibold tracking-wide text-slate-400 transition-all duration-300 hover:border-indigo-500/50 hover:bg-indigo-500/10 hover:text-indigo-300 hover:shadow-[0_0_20px_rgba(99,102,241,0.15)] active:scale-[0.98]"
+      className="group flex w-full items-center justify-center gap-2.5 rounded-2xl border-2 border-dashed border-zinc-800 bg-zinc-900/40 px-4 py-4 text-[15px] font-semibold tracking-wide text-zinc-400 transition-all duration-300 hover:border-zinc-600 hover:bg-zinc-800 hover:text-zinc-200 active:scale-[0.98]"
     >
       <svg
         width="16"

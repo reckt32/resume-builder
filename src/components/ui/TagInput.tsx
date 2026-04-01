@@ -50,21 +50,21 @@ export default function TagInput({
     <div className="flex flex-col gap-2">
       <label
         htmlFor={id}
-        className="text-[11px] font-bold uppercase tracking-widest text-slate-400/90 pl-1"
+        className="text-[11px] font-bold uppercase tracking-widest text-zinc-400/90 pl-1"
       >
         {label}
       </label>
-      <div className="flex flex-wrap gap-2 rounded-2xl border border-slate-700/50 bg-slate-900/40 px-4 py-3.5 shadow-inner transition-all duration-300 hover:border-slate-600/80 focus-within:border-indigo-500/70 focus-within:bg-slate-900/80 focus-within:ring-4 focus-within:ring-indigo-500/15">
+      <div className="flex flex-wrap gap-2 rounded-2xl border border-zinc-800/80 bg-zinc-900/50 px-4 py-3.5 shadow-inner transition-all duration-300 hover:border-zinc-700 focus-within:border-zinc-500 focus-within:bg-zinc-900 focus-within:ring-4 focus-within:ring-zinc-500/10">
         {tags.map((tag, index) => (
           <span
             key={`${tag}-${index}`}
-            className="inline-flex items-center gap-1.5 rounded-lg border border-indigo-500/20 bg-indigo-500/20 px-3 py-1.5 text-xs font-semibold tracking-wide text-indigo-300 backdrop-blur-sm"
+            className="inline-flex items-center gap-1.5 rounded-lg border border-zinc-700 bg-zinc-800 px-3 py-1.5 text-xs font-medium tracking-wide text-zinc-200 backdrop-blur-sm"
           >
             {tag}
             <button
               type="button"
               onClick={() => removeTag(index)}
-              className="ml-0.5 rounded-full p-0.5 transition-colors hover:bg-indigo-500/30 hover:text-white"
+              className="ml-0.5 rounded-full p-0.5 transition-colors hover:bg-zinc-600 hover:text-white"
               aria-label={`Remove ${tag}`}
             >
               <svg
@@ -91,7 +91,7 @@ export default function TagInput({
           onChange={(e) => setInputValue(e.target.value)}
           onKeyDown={handleKeyDown}
           placeholder={tags.length === 0 ? placeholder : ""}
-          className="min-w-[120px] flex-1 bg-transparent text-[15px] text-slate-100 placeholder-slate-500 outline-none"
+          className="min-w-[120px] flex-1 bg-transparent text-[15px] text-zinc-100 placeholder-zinc-500 outline-none"
         />
       </div>
     </div>

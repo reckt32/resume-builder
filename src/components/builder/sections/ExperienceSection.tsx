@@ -85,12 +85,12 @@ function SortableExperienceCard({
       animate={{ opacity: 1, y: 0 }}
       exit={{ opacity: 0, scale: 0.95 }}
       transition={{ duration: 0.2 }}
-      className="rounded-lg border border-slate-700/40 bg-slate-800/20 p-5"
+      className="rounded-lg border border-zinc-800/80 bg-zinc-900/50 p-5"
     >
       <div className="mb-4 flex items-center justify-between">
         <button
           type="button"
-          className="cursor-grab touch-none rounded p-1 text-slate-500 transition-colors hover:bg-slate-700/50 hover:text-slate-300 active:cursor-grabbing"
+          className="cursor-grab touch-none rounded p-1 text-zinc-500 transition-colors hover:bg-zinc-800 hover:text-zinc-300 active:cursor-grabbing"
           {...attributes}
           {...listeners}
           aria-label="Drag to reorder"
@@ -113,7 +113,7 @@ function SortableExperienceCard({
         <button
           type="button"
           onClick={() => onRemove(item.id)}
-          className="rounded p-1.5 text-slate-500 transition-colors hover:bg-red-500/10 hover:text-red-400"
+          className="rounded p-1.5 text-zinc-500 transition-colors hover:bg-red-500/10 hover:text-red-400"
           aria-label="Remove experience"
         >
           <svg
@@ -179,13 +179,13 @@ function SortableExperienceCard({
                 endDate: e.target.checked ? "" : item.endDate,
               })
             }
-            className="h-4 w-4 rounded border-slate-600 bg-slate-800 text-indigo-500 accent-indigo-500"
+            className="h-4 w-4 rounded border-zinc-700 bg-zinc-900 text-black accent-white"
           />
-          <span className="text-sm text-slate-300">Currently working here</span>
+          <span className="text-sm text-zinc-300">Currently working here</span>
         </label>
 
         <div className="flex flex-col gap-3">
-          <span className="text-xs font-medium uppercase tracking-wider text-slate-400">
+          <span className="text-xs font-medium uppercase tracking-wider text-zinc-400">
             Key Achievements
           </span>
           <AnimatePresence initial={false}>
@@ -197,20 +197,20 @@ function SortableExperienceCard({
                 exit={{ opacity: 0, height: 0 }}
                 className="flex items-center gap-2"
               >
-                <span className="text-xl text-indigo-400 pl-1 pr-0.5">•</span>
+                <span className="text-xl text-zinc-400 pl-1 pr-0.5">•</span>
                 <input
                   type="text"
                   value={bullet}
                   onChange={(e) => updateBullet(idx, e.target.value)}
                   placeholder="Describe an achievement..."
-                  className="flex-1 rounded-lg border border-slate-700 bg-slate-800/50 px-3 py-2 text-[16px] text-slate-100 placeholder-slate-500 outline-none transition-all duration-200 focus:border-indigo-500 focus:ring-2 focus:ring-indigo-500/20"
+                  className="flex-1 rounded-lg border border-zinc-800 bg-zinc-900/50 px-3 py-2 text-[16px] text-zinc-100 placeholder-zinc-500 outline-none transition-all duration-200 focus:border-zinc-500 focus:ring-2 focus:ring-zinc-500/20"
                   aria-label={`Bullet point ${idx + 1}`}
                 />
                 {item.bullets.length > 1 && (
                   <button
                     type="button"
                     onClick={() => removeBullet(idx)}
-                    className="shrink-0 rounded p-1 text-slate-500 transition-colors hover:text-red-400"
+                    className="shrink-0 rounded p-1 text-zinc-500 transition-colors hover:text-red-400"
                     aria-label={`Remove bullet point ${idx + 1}`}
                   >
                     <svg
@@ -235,7 +235,7 @@ function SortableExperienceCard({
           <button
             type="button"
             onClick={addBullet}
-            className="self-start rounded px-2 py-1 text-xs font-medium text-indigo-400 transition-colors hover:bg-indigo-500/10"
+            className="self-start rounded px-2 py-1 text-xs font-medium text-zinc-400 transition-colors hover:bg-zinc-800 hover:text-zinc-200"
           >
             + Add bullet
           </button>

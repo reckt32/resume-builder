@@ -29,14 +29,14 @@ export default function SectionCard({
           <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-white/10 bg-black/20 text-xl shadow-inner transition-colors duration-300 group-hover:bg-black/40">
             {icon}
           </div>
-          <h2 className="text-[15px] font-bold tracking-wide text-slate-100 drop-shadow-sm">
+          <h2 className="text-[15px] font-bold tracking-wide text-zinc-100 drop-shadow-sm">
             {title}
           </h2>
         </div>
         <motion.span
           animate={{ rotate: isOpen ? 180 : 0 }}
           transition={{ duration: 0.2 }}
-          className="text-slate-400"
+          className="text-zinc-400"
         >
           <svg
             width="16"

@@ -31,13 +31,13 @@ export default function SkillsSection({
               animate={{ opacity: 1, y: 0 }}
               exit={{ opacity: 0, scale: 0.95 }}
               transition={{ duration: 0.2 }}
-              className="rounded-lg border border-slate-700/40 bg-slate-800/20 p-5"
+              className="rounded-lg border border-zinc-800/80 bg-zinc-900/50 p-5"
             >
               <div className="mb-3 flex justify-end">
                 <button
                   type="button"
                   onClick={() => onRemove(item.id)}
-                  className="rounded p-1.5 text-slate-500 transition-colors hover:bg-red-500/10 hover:text-red-400"
+                  className="rounded p-1.5 text-zinc-500 transition-colors hover:bg-red-500/10 hover:text-red-400"
                   aria-label="Remove skill group"
                 >
                   <svg

@@ -11,7 +11,7 @@ function PreviewExperienceInner({ items }: PreviewExperienceProps) {
 
   return (
     <section className="mb-5">
-      <h2 className="mb-3 border-b border-slate-300 pb-1.5 font-serif text-[14px] font-bold uppercase tracking-widest text-slate-800">
+      <h2 className="mb-3 border-b border-zinc-300 pb-1.5 font-serif text-[14px] font-bold uppercase tracking-widest text-zinc-800">
         Experience
       </h2>
       <div className="flex flex-col gap-4">
@@ -19,30 +19,30 @@ function PreviewExperienceInner({ items }: PreviewExperienceProps) {
           <div key={exp.id}>
             <div className="flex items-baseline justify-between">
               <div>
-                <span className="text-[12px] font-bold text-slate-900">
+                <span className="text-[12px] font-bold text-zinc-900">
                   {exp.role}
                 </span>
                 {exp.role && exp.company && (
-                  <span className="text-[12px] text-slate-600">{" — "}</span>
+                  <span className="text-[12px] text-zinc-600">{" — "}</span>
                 )}
-                <span className="text-[12px] italic text-slate-600">
+                <span className="text-[12px] italic text-zinc-600">
                   {exp.company}
                 </span>
               </div>
-              <span className="shrink-0 text-[11px] text-slate-500">
+              <span className="shrink-0 text-[11px] text-zinc-500">
                 {exp.startDate}
                 {(exp.startDate || exp.endDate || exp.current) && " — "}
                 {exp.current ? "Present" : exp.endDate}
               </span>
             </div>
             {exp.bullets.filter((b) => b.trim()).length > 0 && (
-              <ul className="mt-1.5 list-disc list-inside ml-2 space-y-1 marker:text-slate-600">
+              <ul className="mt-1.5 list-disc list-inside ml-2 space-y-1 marker:text-zinc-600">
                 {exp.bullets
                   .filter((b) => b.trim())
                   .map((bullet, idx) => (
                     <li
                       key={idx}
-                      className="text-[11.5px] leading-[1.6] text-slate-700 pl-1"
+                      className="text-[11.5px] leading-[1.6] text-zinc-700 pl-1"
                     >
                       {bullet}
                     </li>
